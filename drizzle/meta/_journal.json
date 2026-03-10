@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "mysql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1773120915773,
+      "tag": "0000_lazy_imperial_guard",
+      "breakpoints": true
+    }
+  ]
 }
