@@ -1,0 +1,7 @@
+node_modules
+.vite
+.manus-logs
+dist
+.env
+.git
+.tmp

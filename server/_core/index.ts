@@ -1,4 +1,5 @@
 import "dotenv/config";
+process.env.NODE_ENV = process.env.NODE_ENV || 'development';
 import express from "express";
 import { createServer } from "http";
 import net from "net";
@@ -36,6 +37,7 @@ async function startServer() {
   // OAuth callback under /api/oauth/callback
   registerOAuthRoutes(app);
   // tRPC API
+  console.log("Registering tRPC middleware at /api/trpc");
   app.use(
     "/api/trpc",
     createExpressMiddleware({
@@ -43,12 +45,20 @@ async function startServer() {
       createContext,
     })
   );
+  console.log("tRPC middleware registered");
   // development mode uses Vite, production mode uses static files
   if (process.env.NODE_ENV === "development") {
     await setupVite(app, server);
   } else {
     serveStatic(app);
   }
+
+  app.use((err: any, req: express.Request, res: express.Response, next: express.NextFunction) => {
+    if (err instanceof URIError) {
+      return res.status(400).send("Invalid URL");
+    }
+    next(err);
+  });
 
   const preferredPort = parseInt(process.env.PORT || "3000");
   const port = await findAvailablePort(preferredPort);

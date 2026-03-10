@@ -42,8 +42,10 @@ export default function DramaDetail() {
 
   if (!dramaDetail) return null;
 
-  const { drama, tags, episodes } = dramaDetail;
-  const selectedEpisode = episodes[selectedEpisodeIndex];
+  const drama = dramaDetail?.drama || null;
+  const tags = dramaDetail?.tags || [];
+  const episodes = dramaDetail?.episodes || [];
+  const selectedEpisode = (episodes && episodes.length > 0) ? episodes[selectedEpisodeIndex] : undefined;
 
   return (
     <div className="min-h-screen bg-background">
@@ -56,9 +58,12 @@ export default function DramaDetail() {
           <div className="md:col-span-1">
             <div className="relative overflow-hidden rounded-lg bg-muted shadow-lg">
               <img
-                src={drama.cover_url}
-                alt={drama.title}
+                src={drama?.cover_url || "https://placehold.co/400x600?text=No+Cover"}
+                alt={drama?.title || "Drama Cover"}
                 className="w-full h-auto object-cover"
+                onError={(e) => {
+                  e.currentTarget.src = "https://placehold.co/400x600?text=No+Cover";
+                }}
               />
             </div>
           </div>
@@ -66,28 +71,28 @@ export default function DramaDetail() {
           {/* Drama Info */}
           <div className="md:col-span-3">
             <h1 className="text-4xl font-bold text-foreground mb-4">
-              {drama.title}
+              {drama?.title || "Untitled Drama"}
             </h1>
 
             <div className="flex flex-wrap gap-4 mb-6">
               <div className="flex items-center gap-2">
                 <BookOpen className="h-5 w-5 text-primary" />
                 <span className="text-muted-foreground">
-                  {drama.chapter_count} Episodes
+                  {drama?.chapter_count || 0} Episodes
                 </span>
               </div>
               <div className="flex items-center gap-2">
                 <Star className="h-5 w-5 text-primary" />
                 <span className="text-muted-foreground">
-                  {drama.play_count.toLocaleString()} Views
+                  {(drama?.play_count || 0).toLocaleString()} Views
                 </span>
               </div>
               <div className="text-muted-foreground">
-                {drama.provider_name}
+                {drama?.provider_name || "Unknown Provider"}
               </div>
             </div>
 
-            {tags.length > 0 && (
+            {tags && tags.length > 0 && (
               <div className="mb-6">
                 <h3 className="font-semibold text-card-foreground mb-2">Tags</h3>
                 <div className="flex flex-wrap gap-2">
@@ -104,7 +109,7 @@ export default function DramaDetail() {
             )}
 
             <p className="text-muted-foreground leading-relaxed">
-              {drama.introduction}
+              {drama?.introduction || "No description available."}
             </p>
           </div>
         </div>
@@ -118,7 +123,7 @@ export default function DramaDetail() {
             <VideoPlayer
               episode={selectedEpisode}
               onNext={
-                selectedEpisodeIndex < episodes.length - 1
+                selectedEpisodeIndex < (episodes?.length || 0) - 1
                   ? () => setSelectedEpisodeIndex(selectedEpisodeIndex + 1)
                   : undefined
               }
@@ -136,24 +141,36 @@ export default function DramaDetail() {
           <h2 className="text-2xl font-bold text-foreground mb-4">
             Episodes
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {episodes.map((episode, index) => (
-              <button
-                key={episode.id}
-                onClick={() => setSelectedEpisodeIndex(index)}
-                className={`p-4 rounded-lg text-left transition-all duration-300 ${
-                  selectedEpisodeIndex === index
-                    ? "bg-primary text-primary-foreground ring-2 ring-primary"
-                    : "bg-card text-card-foreground hover:bg-secondary"
-                }`}
-              >
-                <h3 className="font-semibold mb-1">{episode.episode_name}</h3>
-                <p className="text-sm opacity-75">
-                  {new Date(episode.released_at).toLocaleDateString()}
-                </p>
-              </button>
-            ))}
-          </div>
+          {episodes && episodes.length > 0 ? (
+            <div className="flex overflow-x-auto md:flex-wrap gap-3 md:gap-4 pb-4 md:pb-0 scrollbar-hide snap-x w-full">
+              {episodes.map((episode, index) => (
+                <button
+                  key={episode.id}
+                  onClick={() => setSelectedEpisodeIndex(index)}
+                  className={`snap-center shrink-0 transition-all duration-300 focus:outline-none flex flex-col items-start justify-center text-left
+                    /* Mobile: Tab style (horizontal scroll) */
+                    px-4 py-3 border-b-2 md:border-0 rounded-none md:rounded-lg min-w-[max-content] md:min-w-[140px]
+                    md:p-4 
+                    ${
+                    selectedEpisodeIndex === index
+                      ? "border-primary text-primary bg-primary/10 md:bg-primary md:text-primary-foreground md:shadow-md md:ring-2 md:ring-primary md:ring-offset-background md:ring-offset-2"
+                      : "border-transparent text-muted-foreground hover:text-foreground hover:bg-accent/50 md:bg-card md:text-card-foreground md:hover:bg-secondary md:border-border md:border"
+                  }`}
+                >
+                  <h3 className={`font-semibold whitespace-nowrap md:whitespace-normal mb-0 md:mb-1 ${selectedEpisodeIndex === index ? 'font-bold' : ''}`}>
+                    {episode?.episode_name || `Episode ${index + 1}`}
+                  </h3>
+                  <p className="text-xs opacity-75 hidden md:block">
+                    {episode?.released_at ? new Date(episode.released_at).toLocaleDateString() : "Unknown release date"}
+                  </p>
+                </button>
+              ))}
+            </div>
+          ) : (
+             <div className="text-muted-foreground p-8 rounded-lg bg-muted text-center">
+                 No episodes available yet.
+             </div>
+          )}
         </div>
       </main>
     </div>

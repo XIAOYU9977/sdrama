@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drama Streaming Player</title>
+    <link rel="stylesheet" href="player.css">
+    <!-- HLS.js for streaming -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+    <div class="player-container" id="playerContainer">
+        <!-- Video Element -->
+        <video id="videoPlayer" playsinline></video>
+
+        <!-- Loading & Error Overlays -->
+        <div id="loadingOverlay" class="overlay hidden">
+            <div class="spinner"></div>
+            <p id="uiLoading">Loading...</p>
+        </div>
+        <div id="errorOverlay" class="overlay hidden">
+            <p id="errorMessage">Video failed to load</p>
+            <button id="retryButton"><span id="uiRetry">Retry</span></button>
+        </div>
+
+        <!-- Double Tap Gesture Zones (Mobile) -->
+        <div id="rewindZone" class="gesture-zone left"><div class="gesture-icon">⏪ 10s</div></div>
+        <div id="forwardZone" class="gesture-zone right"><div class="gesture-icon">10s ⏩</div></div>
+
+        <!-- Player Controls -->
+        <div class="player-controls" id="playerControls">
+            <div class="progress-container" id="progressContainer">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="controls-main">
+                <div class="controls-left">
+                    <button id="playPauseBtn" class="control-btn" title="Play/Pause">▶️</button>
+                    <button id="prevEpBtn" class="control-btn" title="Previous Episode">⏮️</button>
+                    <button id="nextEpBtn" class="control-btn" title="Next Episode">⏭️</button>
+                    
+                    <div class="volume-container">
+                        <button id="muteBtn" class="control-btn" title="Mute/Unmute">🔊</button>
+                        <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="1">
+                    </div>
+
+                    <div class="time-display">
+                        <span id="currentTime">00:00</span> / <span id="duration">00:00</span>
+                    </div>
+                </div>
+
+                <div class="controls-right">
+                    <!-- Subtitle Selector -->
+                    <div class="menu-container">
+                        <button id="subtitleBtn" class="control-btn"><span id="uiSubtitle">Subtitles</span></button>
+                        <div id="subtitleMenu" class="settings-menu hidden">
+                            <ul id="subtitleList">
+                                <li data-lang="off" class="active">Off</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Quality Selector -->
+                    <div class="menu-container">
+                        <button id="qualityBtn" class="control-btn"><span id="uiQuality">Quality</span></button>
+                        <div id="qualityMenu" class="settings-menu hidden">
+                            <ul id="qualityList">
+                                <li data-quality="auto" class="active">Auto</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Language Selector (UI) -->
+                    <div class="menu-container">
+                        <button id="langBtn" class="control-btn">🌐</button>
+                        <div id="langMenu" class="settings-menu hidden">
+                            <ul id="langList">
+                                <li data-lang="en" class="active">English</li>
+                                <li data-lang="id">Indonesia</li>
+                                <li data-lang="zh">Chinese</li>
+                                <li data-lang="ko">Korean</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <button id="fullscreenBtn" class="control-btn" title="Fullscreen">🔲</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="api.js"></script>
+    <script src="subtitle.js"></script>
+    <script src="player.js"></script>
+</body>
+</html>

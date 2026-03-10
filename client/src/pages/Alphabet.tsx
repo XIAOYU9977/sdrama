@@ -28,28 +28,44 @@ export default function Alphabet() {
         </h1>
 
         {/* Letter Selector */}
-        <div className="mb-8 p-4 rounded-lg bg-card">
-          <div className="flex flex-wrap gap-2">
-            <Button
-              variant={selectedLetter === undefined ? "default" : "outline"}
+        <div className="mb-8 md:p-0">
+          <div className="flex overflow-x-auto md:flex-wrap gap-2 md:gap-3 pb-2 md:pb-0 scrollbar-hide snap-x w-full">
+            <button
               onClick={() => {
                 setSelectedLetter(undefined);
                 setPage(1);
               }}
+              className={`snap-center shrink-0 transition-all duration-300 focus:outline-none flex items-center justify-center font-medium
+                /* Mobile: Tab style */
+                px-5 py-3 border-b-2 md:border-0 rounded-none md:rounded-md min-w-[max-content]
+                md:px-4 md:py-2 md:shadow-sm
+                ${
+                selectedLetter === undefined
+                  ? "border-primary text-primary bg-primary/10 md:bg-primary md:text-primary-foreground md:ring-2 md:ring-primary md:ring-offset-background md:ring-offset-2"
+                  : "border-transparent text-muted-foreground hover:text-foreground hover:bg-accent/50 md:bg-card md:text-card-foreground md:hover:bg-secondary md:border-border md:border"
+              }`}
             >
               All
-            </Button>
+            </button>
             {ALPHABET.map((letter) => (
-              <Button
+              <button
                 key={letter}
-                variant={selectedLetter === letter ? "default" : "outline"}
                 onClick={() => {
                   setSelectedLetter(letter);
                   setPage(1);
                 }}
+                className={`snap-center shrink-0 transition-all duration-300 focus:outline-none flex items-center justify-center font-medium
+                  /* Mobile: Tab style */
+                  px-5 py-3 border-b-2 md:border-0 rounded-none md:rounded-md min-w-[48px]
+                  md:px-4 md:py-2 md:shadow-sm
+                  ${
+                  selectedLetter === letter
+                    ? "border-primary text-primary bg-primary/10 md:bg-primary md:text-primary-foreground md:ring-2 md:ring-primary md:ring-offset-background md:ring-offset-2"
+                    : "border-transparent text-muted-foreground hover:text-foreground hover:bg-accent/50 md:bg-card md:text-card-foreground md:hover:bg-secondary md:border-border md:border"
+                }`}
               >
                 {letter}
-              </Button>
+              </button>
             ))}
           </div>
         </div>
