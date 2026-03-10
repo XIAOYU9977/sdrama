@@ -41,9 +41,9 @@ export default function Home() {
               Popular Dramas
             </h2>
             <Link href="/browse?sort_by=play_count">
-              <a className="text-sm font-medium text-primary hover:text-primary/80 transition-colors">
+              <div className="text-sm font-medium text-primary hover:text-primary/80 transition-colors cursor-pointer">
                 View All →
-              </a>
+              </div>
             </Link>
           </div>
 
@@ -74,9 +74,9 @@ export default function Home() {
               Trending Now
             </h2>
             <Link href="/browse?sort_by=updated_at">
-              <a className="text-sm font-medium text-primary hover:text-primary/80 transition-colors">
+              <div className="text-sm font-medium text-primary hover:text-primary/80 transition-colors cursor-pointer">
                 View All →
-              </a>
+              </div>
             </Link>
           </div>
 

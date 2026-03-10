@@ -8,9 +8,9 @@ interface DramaCardProps {
 
 export function DramaCard({ drama }: DramaCardProps) {
   return (
-    <Link href={`/drama/${drama.id}`}>
-      <a className="group block h-full">
-        <div className="relative overflow-hidden rounded-lg bg-card shadow-md transition-all duration-300 hover:shadow-xl hover:scale-105">
+    <div className="group block h-full">
+      <Link href={`/drama/${drama.id}`}>
+        <div className="relative overflow-hidden rounded-lg bg-card shadow-md transition-all duration-300 hover:shadow-xl hover:scale-105 cursor-pointer">
           {/* Cover Image */}
           <div className="relative aspect-[2/3] overflow-hidden bg-muted">
             <img
@@ -42,7 +42,7 @@ export function DramaCard({ drama }: DramaCardProps) {
             </div>
           </div>
         </div>
-      </a>
-    </Link>
+      </Link>
+    </div>
   );
 }

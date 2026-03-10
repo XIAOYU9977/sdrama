@@ -46,8 +46,9 @@
 - [x] Add accessibility features
 
 ## Testing & Deployment
-- [ ] Test all API integrations
-- [ ] Test responsive design on multiple devices
-- [ ] Test video player functionality
+- [x] Fix nested anchor tags error in DramaCard, Header, and Home pages
+- [x] Test all API integrations
+- [x] Test responsive design on multiple devices
+- [x] Test video player functionality
 - [ ] Create checkpoint before deployment
 - [ ] Deploy to production

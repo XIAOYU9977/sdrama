@@ -23,48 +23,48 @@ export function Header() {
       <div className="container flex items-center justify-between py-4">
         {/* Logo */}
         <Link href="/">
-          <a className="flex items-center gap-2 font-bold text-xl text-primary hover:text-primary/80 transition-colors">
+          <div className="flex items-center gap-2 font-bold text-xl text-primary hover:text-primary/80 transition-colors cursor-pointer">
             <div className="h-8 w-8 rounded-lg bg-primary flex items-center justify-center text-primary-foreground">
               🎬
             </div>
             <span className="hidden sm:inline">SDrama</span>
-          </a>
+          </div>
         </Link>
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-6">
           <Link href="/">
-            <a
-              className={`text-sm font-medium transition-colors ${
+            <div
+              className={`text-sm font-medium transition-colors cursor-pointer ${
                 isActive("/")
                   ? "text-primary"
                   : "text-muted-foreground hover:text-foreground"
               }`}
             >
               Home
-            </a>
+            </div>
           </Link>
           <Link href="/browse">
-            <a
-              className={`text-sm font-medium transition-colors ${
+            <div
+              className={`text-sm font-medium transition-colors cursor-pointer ${
                 isActive("/browse")
                   ? "text-primary"
                   : "text-muted-foreground hover:text-foreground"
               }`}
             >
               Browse
-            </a>
+            </div>
           </Link>
           <Link href="/alphabet">
-            <a
-              className={`text-sm font-medium transition-colors ${
+            <div
+              className={`text-sm font-medium transition-colors cursor-pointer ${
                 isActive("/alphabet")
                   ? "text-primary"
                   : "text-muted-foreground hover:text-foreground"
               }`}
             >
               A-Z
-            </a>
+            </div>
           </Link>
         </nav>
 
@@ -128,8 +128,8 @@ export function Header() {
             {/* Mobile Navigation */}
             <nav className="flex flex-col gap-2">
               <Link href="/">
-                <a
-                  className={`block px-4 py-2 rounded-lg transition-colors ${
+                <div
+                  className={`block px-4 py-2 rounded-lg transition-colors cursor-pointer ${
                     isActive("/")
                       ? "bg-primary text-primary-foreground"
                       : "text-foreground hover:bg-secondary"
@@ -137,11 +137,11 @@ export function Header() {
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Home
-                </a>
+                </div>
               </Link>
               <Link href="/browse">
-                <a
-                  className={`block px-4 py-2 rounded-lg transition-colors ${
+                <div
+                  className={`block px-4 py-2 rounded-lg transition-colors cursor-pointer ${
                     isActive("/browse")
                       ? "bg-primary text-primary-foreground"
                       : "text-foreground hover:bg-secondary"
@@ -149,11 +149,11 @@ export function Header() {
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Browse
-                </a>
+                </div>
               </Link>
               <Link href="/alphabet">
-                <a
-                  className={`block px-4 py-2 rounded-lg transition-colors ${
+                <div
+                  className={`block px-4 py-2 rounded-lg transition-colors cursor-pointer ${
                     isActive("/alphabet")
                       ? "bg-primary text-primary-foreground"
                       : "text-foreground hover:bg-secondary"
@@ -161,7 +161,7 @@ export function Header() {
                   onClick={() => setIsMenuOpen(false)}
                 >
                   A-Z
-                </a>
+                </div>
               </Link>
             </nav>
           </div>
