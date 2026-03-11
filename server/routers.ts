@@ -16,8 +16,33 @@ import {
   getApiStatus,
 } from "./sdrama";
 
+import {
+  getMovieboxList,
+  getPopularMoviebox,
+  getTrendingMoviebox,
+  searchMoviebox,
+  getMovieboxDetail,
+  getMovieboxEpisodes,
+} from "./moviebox";
+
+import {
+  getAnimeList,
+  getPopularAnime,
+  getLatestAnime,
+  getSeasonAnime,
+  getUpcomingAnime,
+  getSpotlightAnime,
+  searchAnime,
+  getAnimeGenres,
+  getAnimeDetail,
+  getAnimeEpisodes,
+  getAnimeEpisodeDetail,
+} from "./anime";
+
+import { getWatchHistory, upsertWatchHistory } from "./db";
+
 export const appRouter = router({
-    // if you need to use socket.io, read and register route in server/_core/index.ts, all api should start with '/api/' so that the gateway can route correctly
+  // if you need to use socket.io, read and register route in server/_core/index.ts, all api should start with '/api/' so that the gateway can route correctly
   system: systemRouter,
   auth: router({
     me: publicProcedure.query(opts => opts.ctx.user),
@@ -117,6 +142,207 @@ export const appRouter = router({
         })
       )
       .query(({ input }) => getAlphabetDramas(input)),
+  }),
+
+  moviebox: router({
+    list: publicProcedure
+      .input(
+        z.object({
+          type: z.string().optional(),
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+          language: z.string().optional(),
+          tag: z.string().optional(),
+          sort_by: z.string().optional(),
+          sort_order: z.string().optional(),
+        })
+      )
+      .query(({ input }) => getMovieboxList(input)),
+
+    popular: publicProcedure
+      .input(
+        z.object({
+          type: z.string().optional(),
+          language: z.string().optional(),
+        })
+      )
+      .query(({ input }) => getPopularMoviebox(input)),
+
+    trending: publicProcedure
+      .input(
+        z.object({
+          type: z.string().optional(),
+          language: z.string().optional(),
+        })
+      )
+      .query(({ input }) => getTrendingMoviebox(input)),
+
+    search: publicProcedure
+      .input(
+        z.object({
+          q: z.string(),
+          type: z.string().optional(),
+          language: z.string().optional(),
+        })
+      )
+      .query(({ input }) => searchMoviebox(input)),
+
+    detail: publicProcedure
+      .input(
+        z.object({
+          id: z.number(),
+          expires_in: z.number().optional(),
+        })
+      )
+      .query(({ input }) => getMovieboxDetail(input.id, input.expires_in)),
+
+    episodes: publicProcedure
+      .input(
+        z.object({
+          id: z.number(),
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+          expires_in: z.number().optional(),
+        })
+      )
+      .query(({ input }) => getMovieboxEpisodes(input.id, {
+        page: input.page,
+        per_page: input.per_page,
+        expires_in: input.expires_in
+      })),
+  }),
+
+  anime: router({
+    list: publicProcedure
+      .input(
+        z.object({
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+          genre: z.string().optional(),
+          origin: z.string().optional(),
+          status: z.string().optional(),
+          season: z.string().optional(),
+          year: z.number().optional(),
+          sort_by: z.string().optional(),
+        })
+      )
+      .query(({ input }) => getAnimeList(input)),
+
+    popular: publicProcedure
+      .input(
+        z.object({
+          origin: z.string().optional(),
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+        })
+      )
+      .query(({ input }) => getPopularAnime(input)),
+
+    latest: publicProcedure
+      .input(
+        z.object({
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+        })
+      )
+      .query(({ input }) => getLatestAnime(input)),
+
+    season: publicProcedure
+      .input(
+        z.object({
+          season: z.string().optional(),
+          year: z.number().optional(),
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+        })
+      )
+      .query(({ input }) => getSeasonAnime(input)),
+
+    upcoming: publicProcedure
+      .input(
+        z.object({
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+        })
+      )
+      .query(({ input }) => getUpcomingAnime(input)),
+
+    spotlight: publicProcedure.query(() => getSpotlightAnime()),
+
+    search: publicProcedure
+      .input(
+        z.object({
+          q: z.string(),
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+        })
+      )
+      .query(({ input }) => searchAnime(input)),
+
+    genres: publicProcedure.query(() => getAnimeGenres()),
+
+    detail: publicProcedure
+      .input(z.object({ id: z.string() }))
+      .query(({ input }) => getAnimeDetail(input.id)),
+
+    episodes: publicProcedure
+      .input(
+        z.object({
+          id: z.string(),
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+        })
+      )
+      .query(({ input }) => getAnimeEpisodes(input.id, input)),
+
+    episodeDetail: publicProcedure
+      .input(
+        z.object({
+          id: z.string(),
+          episode: z.number(),
+          expires_in: z.number().optional(),
+        })
+      )
+      .query(({ input }) => getAnimeEpisodeDetail(input.id, String(input.episode), { expires_in: input.expires_in })),
+  }),
+
+  history: router({
+    getList: publicProcedure
+      .input(
+        z.object({
+          page: z.number().default(1),
+          per_page: z.number().default(20),
+        })
+      )
+      .query(async ({ ctx, input }) => {
+        if (!ctx.user) return { data: [], meta: { page: 1, per_page: 20, total: 0, total_pages: 0 } };
+        return getWatchHistory(ctx.user.id, input.page, input.per_page);
+      }),
+
+    upsertProgress: publicProcedure
+      .input(
+        z.object({
+          mediaType: z.enum(["drama", "movie", "series"]),
+          mediaId: z.number(),
+          title: z.string(),
+          coverUrl: z.string().optional(),
+          episodeIndex: z.number(),
+          progressSeconds: z.number(),
+        })
+      )
+      .mutation(async ({ ctx, input }) => {
+        if (!ctx.user) return { success: false, error: "Not logged in" };
+        await upsertWatchHistory({
+          userId: ctx.user.id,
+          mediaType: input.mediaType,
+          mediaId: input.mediaId,
+          title: input.title,
+          coverUrl: input.coverUrl ?? null,
+          episodeIndex: input.episodeIndex,
+          progressSeconds: input.progressSeconds,
+        });
+        return { success: true };
+      }),
   }),
 
   metadata: router({

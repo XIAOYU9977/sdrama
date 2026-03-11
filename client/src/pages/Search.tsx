@@ -10,7 +10,11 @@ export default function Search() {
   const query = params.get("q") || "";
   const page = parseInt(params.get("page") || "1");
 
-  const { data: searchData, isLoading, error } = useSearchDramas(query, page, 20);
+  const {
+    data: searchData,
+    isLoading,
+    error,
+  } = useSearchDramas(query, page, 20);
 
   return (
     <div className="min-h-screen bg-background">
@@ -40,7 +44,7 @@ export default function Search() {
           </div>
         ) : searchData && searchData.data.length > 0 ? (
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-            {searchData.data.map((drama) => (
+            {searchData.data.map(drama => (
               <DramaCard key={drama.id} drama={drama} />
             ))}
           </div>

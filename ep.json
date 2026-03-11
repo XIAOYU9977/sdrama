@@ -1,0 +1,78 @@
+{
+  "data": {
+    "anime": {
+      "id": "demon-slayer-kimetsu-no-yaiba",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "cover_url": "https://cdn.skuy.co.id/AnimeAssets/Demon_Slayer_Kimetsu_no_Yaiba/Poster.webp",
+      "description": "Sejak kematian ayahnya, beban mendukung keluarga telah jatuh di atas bahu Tanjirou Kamado. Meskipun hidup miskin di gunung terpencil, keluarga Kamado dapat menikmati kehidupan yang relatif damai dan bahagia. Suatu hari, Tanjirou memutuskan untuk pergi ke desa setempat untuk menghasilkan sedikit uang dengan menjual arang. Dalam perjalanan kembali, Night Falls, memaksa Tanjirou untuk berlindung di rumah seorang pria aneh, yang memperingatkannya tentang keberadaan setan pemakan daging yang mengintai di hutan di malam hari.\n\nKetika dia akhirnya tiba di rumah pada hari berikutnya, dia bertemu dengan pemandangan yang mengerikan - seluruh keluarga telah dibantai. Lebih buruk lagi, satu -satunya yang selamat adalah saudara perempuannya Nezuko, yang telah berubah menjadi iblis yang haus darah. Dikonsumsi oleh kemarahan dan kebencian, Tanjirou bersumpah untuk membalas dendam keluarganya dan tinggal di dekat saudara kandungnya yang tersisa. Bersamaan dengan kelompok misterius yang menyebut diri mereka Korps Pembunuh Iblis, Tanjirou akan melakukan apa pun untuk membunuh setan -setan dan melindungi sisa -sisa kemanusiaan saudara perempuannya yang tercinta.",
+      "genres": [
+        "Action",
+        "Demons",
+        "Historical",
+        "Shounen",
+        "Supernatural"
+      ],
+      "anilist_id": 101922,
+      "anilist_data": {
+        "id": 101922,
+        "title": {
+          "romaji": "Kimetsu no Yaiba",
+          "english": "Demon Slayer: Kimetsu no Yaiba",
+          "native": "鬼滅の刃"
+        },
+        "coverImage": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101922-WBsBl0ClmgYL.jpg",
+          "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx101922-WBsBl0ClmgYL.jpg",
+          "color": null
+        },
+        "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101922-33MtJGsUSxga.jpg",
+        "description": "It is the Taisho Period in Japan. Tanjiro, a kindhearted boy who sells charcoal for a living, finds his family slaughtered by a demon. To make matters worse, his younger sister Nezuko, the sole survivor, has been transformed into a demon herself. Though devastated by this grim reality, Tanjiro resolves to become a “demon slayer” so that he can turn his sister back into a human, and kill the demon that massacred his family.\n\n\n\n(Source: Crunchyroll)",
+        "episodes": 26,
+        "averageScore": 82,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Fantasy",
+          "Supernatural"
+        ],
+        "countryOfOrigin": "JP",
+        "trailer": {
+          "id": "6vMuWuWlW4I",
+          "site": "youtube",
+          "thumbnail": null
+        },
+        "duration": 24,
+        "format": "TV",
+        "status": "FINISHED",
+        "season": "SPRING",
+        "seasonYear": 2019,
+        "startDate": {
+          "year": 2019,
+          "month": 4,
+          "day": 6
+        },
+        "endDate": {
+          "year": 2019,
+          "month": 9,
+          "day": 28
+        },
+        "source": "MANGA",
+        "popularity": 907544,
+        "favourites": 44784
+      },
+      "available_episodes": 26,
+      "stats": {
+        "sub": 26,
+        "dub": 26
+      }
+    },
+    "assets": {
+      "anime_id": "demon-slayer-kimetsu-no-yaiba",
+      "real_poster": "https://play.skuy.co.id/images/anime/Demon_Slayer_Kimetsu_no_Yaiba/Poster.webp",
+      "real_banner": "https://play.skuy.co.id/images/anime/Demon_Slayer_Kimetsu_no_Yaiba/Banner.webp",
+      "logo_url": "https://play.skuy.co.id/images/anime/Demon_Slayer_Kimetsu_no_Yaiba/Logo.webp",
+      "is_processing": false
+    }
+  }
+}

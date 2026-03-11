@@ -183,10 +183,7 @@ export async function getAlphabetDramas(params: {
   letter?: string;
   page?: number;
   per_page?: number;
-}): Promise<
-  | { data: AlphabetCount[] }
-  | PaginatedResponse<Drama>
-> {
+}): Promise<{ data: AlphabetCount[] } | PaginatedResponse<Drama>> {
   const searchParams = new URLSearchParams();
 
   if (params.letter) searchParams.append("letter", params.letter);
@@ -194,9 +191,9 @@ export async function getAlphabetDramas(params: {
   if (params.per_page) searchParams.append("per_page", String(params.per_page));
 
   const path = `/api/dramas/alphabet?${searchParams.toString()}`;
-  return sdramaFetch<
-    { data: AlphabetCount[] } | PaginatedResponse<Drama>
-  >(path);
+  return sdramaFetch<{ data: AlphabetCount[] } | PaginatedResponse<Drama>>(
+    path
+  );
 }
 
 /**

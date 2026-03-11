@@ -7,9 +7,23 @@ interface DramaCardProps {
 }
 
 export function DramaCard({ drama }: DramaCardProps) {
+  const isMoviebox = drama.provider_slug?.includes("moviebox");
+  const href = isMoviebox ? `/moviebox/${drama.id}` : `/drama/${drama.id}`;
+
+  let displayChapterCount = drama.chapter_count;
+  if (isMoviebox && drama.raw_data) {
+    let tmdb = (drama.raw_data as any)?.tmdb;
+    if (!tmdb && typeof drama.raw_data === "string") {
+      try { tmdb = JSON.parse(drama.raw_data).tmdb; } catch (e) {}
+    }
+    if (tmdb?.number_of_episodes) {
+      displayChapterCount = tmdb.number_of_episodes;
+    }
+  }
+
   return (
     <div className="group block h-full">
-      <Link href={`/drama/${drama.id}`}>
+      <Link href={href}>
         <div className="relative overflow-hidden rounded-lg bg-card shadow-md transition-all duration-300 hover:shadow-xl hover:scale-105 cursor-pointer">
           {/* Cover Image */}
           <div className="relative aspect-[2/3] overflow-hidden bg-muted">
@@ -35,7 +49,7 @@ export function DramaCard({ drama }: DramaCardProps) {
             </h3>
             <div className="mt-2 flex items-center gap-2 text-xs text-muted-foreground">
               <BookOpen className="h-3 w-3" />
-              <span>{drama.chapter_count} episodes</span>
+              <span>{displayChapterCount} episodes</span>
             </div>
             <div className="mt-1 text-xs text-muted-foreground">
               {drama.provider_name}

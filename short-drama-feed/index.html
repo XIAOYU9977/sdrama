@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Short Drama Stream</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- HLS.js for Adaptive Bitrate Streaming -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="app-container" id="appContainer">
+      <!-- Feed Container -->
+      <div class="video-feed" id="videoFeed">
+        <!-- Videos will be dynamically injected here -->
+      </div>
+
+      <!-- Global Subtitle Settings Modal (Hidden by Default) -->
+      <div id="globalSubSettingsModal" class="modal hidden">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3>Pengaturan Subtitle</h3>
+            <button id="closeSubModalBtn" class="icon-btn">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+          <div class="modal-body">
+            <div class="setting-row">
+              <label>Bahasa:</label>
+              <select id="globalLangSelect">
+                <option value="off">Off</option>
+                <option value="id">Indonesian</option>
+                <option value="en">English</option>
+              </select>
+            </div>
+            <div class="setting-row">
+              <label>Ukuran Font:</label>
+              <select id="globalSizeSelect">
+                <option value="12px">Kecil</option>
+                <option value="16px">Sedang</option>
+                <option value="22px">Besar</option>
+              </select>
+            </div>
+            <div class="setting-row">
+              <label>Warna Teks:</label>
+              <input type="color" id="globalColorPicker" value="#ffffff" />
+            </div>
+            <div class="setting-row">
+              <label>Background:</label>
+              <input type="color" id="globalBgPicker" value="#000000" />
+            </div>
+            <div class="setting-row">
+              <label>Posisi (Bawah):</label>
+              <input
+                type="range"
+                id="globalPosRange"
+                min="10"
+                max="50"
+                value="20"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Template for Video Item -->
+    <template id="videoItemTemplate">
+      <div class="video-item">
+        <div class="video-wrapper">
+          <video
+            class="short-video"
+            playsinline
+            crossorigin="anonymous"
+            loop
+            muted
+          ></video>
+          <div class="loading-spinner">
+            <div class="spinner"></div>
+          </div>
+        </div>
+
+        <!-- Custom Subtitle Overlay -->
+        <div class="custom-subtitle-container hidden">
+          <span class="custom-subtitle-text"></span>
+        </div>
+
+        <!-- Side Actions (Like, Comment, Share) -->
+        <div class="sidebar-actions">
+          <button class="action-btn like-btn">
+            <i class="fas fa-heart"></i>
+            <span>12K</span>
+          </button>
+          <button class="action-btn comment-btn">
+            <i class="fas fa-comment-dots"></i>
+            <span>456</span>
+          </button>
+          <button class="action-btn share-btn">
+            <i class="fas fa-share"></i>
+            <span>Share</span>
+          </button>
+        </div>
+
+        <!-- Bottom UI Area (Metadata & Controls) -->
+        <div class="bottom-overlay">
+          <div class="metadata">
+            <h2 class="video-title">Title</h2>
+            <p class="video-desc">Description</p>
+          </div>
+
+          <div class="custom-controls">
+            <button class="control-btn play-pause-btn">
+              <i class="fas fa-play"></i>
+            </button>
+
+            <div class="progress-container">
+              <div class="progress-bar"></div>
+            </div>
+
+            <div class="right-controls">
+              <button class="control-btn mute-btn">
+                <i class="fas fa-volume-mute"></i>
+              </button>
+              <button class="control-btn sub-settings-btn">
+                <i class="fas fa-closed-captioning"></i>
+              </button>
+              <button class="control-btn fullscreen-btn">
+                <i class="fas fa-expand"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

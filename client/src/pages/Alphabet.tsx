@@ -8,15 +8,30 @@ import { Button } from "@/components/ui/button";
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 
 export default function Alphabet() {
-  const [selectedLetter, setSelectedLetter] = useState<string | undefined>(undefined);
+  const [selectedLetter, setSelectedLetter] = useState<string | undefined>(
+    undefined
+  );
   const [page, setPage] = useState(1);
 
-  const { data: alphabetData, isLoading, error } = useAlphabetDramas(selectedLetter, page, 20);
+  const {
+    data: alphabetData,
+    isLoading,
+    error,
+  } = useAlphabetDramas(selectedLetter, page, 20);
 
   const isShowingCounts = !selectedLetter;
-  const counts = isShowingCounts && alphabetData && "data" in alphabetData ? (alphabetData.data as any[]) : [];
-  const dramas = !isShowingCounts && alphabetData && "data" in alphabetData ? (alphabetData.data as any[]) : [];
-  const meta = !isShowingCounts && alphabetData && "meta" in alphabetData ? (alphabetData as any).meta : null;
+  const counts =
+    isShowingCounts && alphabetData && "data" in alphabetData
+      ? (alphabetData.data as any[])
+      : [];
+  const dramas =
+    !isShowingCounts && alphabetData && "data" in alphabetData
+      ? (alphabetData.data as any[])
+      : [];
+  const meta =
+    !isShowingCounts && alphabetData && "meta" in alphabetData
+      ? (alphabetData as any).meta
+      : null;
 
   return (
     <div className="min-h-screen bg-background">
@@ -40,14 +55,14 @@ export default function Alphabet() {
                 px-5 py-3 border-b-2 md:border-0 rounded-none md:rounded-md min-w-[max-content]
                 md:px-4 md:py-2 md:shadow-sm
                 ${
-                selectedLetter === undefined
-                  ? "border-primary text-primary bg-primary/10 md:bg-primary md:text-primary-foreground md:ring-2 md:ring-primary md:ring-offset-background md:ring-offset-2"
-                  : "border-transparent text-muted-foreground hover:text-foreground hover:bg-accent/50 md:bg-card md:text-card-foreground md:hover:bg-secondary md:border-border md:border"
-              }`}
+                  selectedLetter === undefined
+                    ? "border-primary text-primary bg-primary/10 md:bg-primary md:text-primary-foreground md:ring-2 md:ring-primary md:ring-offset-background md:ring-offset-2"
+                    : "border-transparent text-muted-foreground hover:text-foreground hover:bg-accent/50 md:bg-card md:text-card-foreground md:hover:bg-secondary md:border-border md:border"
+                }`}
             >
               All
             </button>
-            {ALPHABET.map((letter) => (
+            {ALPHABET.map(letter => (
               <button
                 key={letter}
                 onClick={() => {
@@ -59,10 +74,10 @@ export default function Alphabet() {
                   px-5 py-3 border-b-2 md:border-0 rounded-none md:rounded-md min-w-[48px]
                   md:px-4 md:py-2 md:shadow-sm
                   ${
-                  selectedLetter === letter
-                    ? "border-primary text-primary bg-primary/10 md:bg-primary md:text-primary-foreground md:ring-2 md:ring-primary md:ring-offset-background md:ring-offset-2"
-                    : "border-transparent text-muted-foreground hover:text-foreground hover:bg-accent/50 md:bg-card md:text-card-foreground md:hover:bg-secondary md:border-border md:border"
-                }`}
+                    selectedLetter === letter
+                      ? "border-primary text-primary bg-primary/10 md:bg-primary md:text-primary-foreground md:ring-2 md:ring-primary md:ring-offset-background md:ring-offset-2"
+                      : "border-transparent text-muted-foreground hover:text-foreground hover:bg-accent/50 md:bg-card md:text-card-foreground md:hover:bg-secondary md:border-border md:border"
+                  }`}
               >
                 {letter}
               </button>

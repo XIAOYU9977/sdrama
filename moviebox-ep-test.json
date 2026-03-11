@@ -1,0 +1,1246 @@
+{
+  "data": [
+    {
+      "id": 16547976,
+      "drama_id": 713223,
+      "external_id": "1-1",
+      "episode_index": 1001,
+      "episode_name": "S1E1",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/video.mp4?sig=d8c14faed52e8febc4e0405e3a44a629dab3e9e81c0c81b6f18fe7e2197a1b97&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_ms.srt",
+          "lang": "ms"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/video_360p.mp4?sig=10cbc595bbaf063bbebf4951d99a840018b731db58c48d8b00c095b4533a3fc8&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1001/video_480p.mp4?sig=040ac7793109ac115918c64b1041e8d73a3e1fbcb71de88c3df2a8ec71800f5d&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T15:40:02.040622Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547980,
+      "drama_id": 713223,
+      "external_id": "1-2",
+      "episode_index": 1002,
+      "episode_name": "S1E2",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/video.mp4?sig=9fc562466cb2903e40db4d57973011f28fd05043569d6274197b32c7504a7680&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/video_360p.mp4?sig=ef739208e196d5d4bffcb863a91316444e533e96d9361a6c3dce7ff017e1acb6&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1002/video_480p.mp4?sig=cf1d8c153fe22535a44b0000232c5b95d0c4d0ac3fa734a5454b44b312062a52&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T15:43:05.442051Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547981,
+      "drama_id": 713223,
+      "external_id": "1-3",
+      "episode_index": 1003,
+      "episode_name": "S1E3",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/video.mp4?sig=b9788876de80094d1550a0c65d059ee62a3d00a00a970602055f30d582fd59e2&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/subtitle_ur.srt",
+          "lang": "ur"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/video_360p.mp4?sig=a7de46c3f4db43d0dac858460abc616153869fc24226961b67f1cd84fe198610&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1003/video_480p.mp4?sig=eb693f9532d17544ece262ede25d7f4b7005bbb1be0e7ea3178c58ca71651650&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T15:49:56.167159Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547982,
+      "drama_id": 713223,
+      "external_id": "1-4",
+      "episode_index": 1004,
+      "episode_name": "S1E4",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/video.mp4?sig=7ac0860717cd98104c523361f06ea86f04e6f33891a3b014df6d454d217e4813&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/video_360p.mp4?sig=00f80868f871ab1c2cfa3b7d0542b31a78069310aefbab3da1ef5dbabe9fb4fd&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1004/video_480p.mp4?sig=5bea742136552ebc6084c239f09a447f1f66a0f819b57cdb9b378e1486b7e027&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T17:00:57.613208Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547983,
+      "drama_id": 713223,
+      "external_id": "1-5",
+      "episode_index": 1005,
+      "episode_name": "S1E5",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/video.mp4?sig=d5d8d4699fe5f375137d1c59dec247b8e47e11a0a4e6c7f2a986dc3515ab7f6d&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/video_360p.mp4?sig=13b3923aee5d672dd3c023a897b39f3c81c9d639e9326cdb91613ae6ce1492c4&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1005/video_480p.mp4?sig=27268eaadb3366868eb5bb56a7f0e28e1665a46d648157ce48b0fca6a608ed66&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T17:04:05.203681Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547984,
+      "drama_id": 713223,
+      "external_id": "1-6",
+      "episode_index": 1006,
+      "episode_name": "S1E6",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/video.mp4?sig=a6247d9dbac2f17e7a595e995f79f053ab31a95979b4be2ed7000f840b5d0dfa&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/video_360p.mp4?sig=bab5914ea7f473319caeb5a76a145f5a7e12bbe0acae2cb5a2832c3257fe4a08&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1006/video_480p.mp4?sig=79d6534d09921a8cccf616657bcfd95959dae627d8575725dbd0031e7e3384c2&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T17:07:48.171310Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547985,
+      "drama_id": 713223,
+      "external_id": "1-7",
+      "episode_index": 1007,
+      "episode_name": "S1E7",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/video.mp4?sig=25f357398d24c4a8c5f2a31ac8d0f5d67dd497c02545bd8c4fb7ce21a0044db5&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/video_360p.mp4?sig=2daf9b55228a316db836b91750f53d4528cd252fab3ca32bcc4549a44bce4e2d&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1007/video_480p.mp4?sig=ca89541def2968fc5134db0e7bca781f1b9ae997c4e233ff305a67b7419ef2ba&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:03:45.136272Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547986,
+      "drama_id": 713223,
+      "external_id": "1-8",
+      "episode_index": 1008,
+      "episode_name": "S1E8",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/video.mp4?sig=1dece33e4038892f02e19348cc620ecc7aac724b549b1474312604a4126c5149&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/video_360p.mp4?sig=006c38e5d3d6c30b4eae4dc734658dec5444856be001a57f8463dc14fc25579b&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1008/video_480p.mp4?sig=f4c6c07430d4d943d6f7eafe9fca372e9a2bd11a7708ad89eab341859569fba5&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:11:58.084467Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547987,
+      "drama_id": 713223,
+      "external_id": "1-9",
+      "episode_index": 1009,
+      "episode_name": "S1E9",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/video.mp4?sig=e75abe3bd262322a50e2db2f1fc9dca11c215481aa93244ad70f69599474eb58&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/video_360p.mp4?sig=98903bd7ec343c4856f8e7d1be7da30f3f15a8dcdee598c2f50c8c91700d3fbb&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1009/video_480p.mp4?sig=bf12b7f9ad732653177c85d7272920577dee2d4f42719ec9378552d64dcdca37&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:19:39.338036Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547988,
+      "drama_id": 713223,
+      "external_id": "1-10",
+      "episode_index": 1010,
+      "episode_name": "S1E10",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/video.mp4?sig=67a4c0987cfe0f2828c8858263008f53b00312f7732d39082b6d4e1c4fe09195&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/video_360p.mp4?sig=c58fa6d0edf68d7320e179d373cfdd8ba5ae4da002d76a87acd532cd4db59b6f&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1010/video_480p.mp4?sig=fc78751df0735726f195c1b51b74be36aa0f084f62ae620b437accaa6779b055&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:23:13.609440Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547989,
+      "drama_id": 713223,
+      "external_id": "1-11",
+      "episode_index": 1011,
+      "episode_name": "S1E11",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/video.mp4?sig=8f97f248cf0bfcaf5217b34ccda3bea865513dfa6ce758afb3fd94c889b888f2&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/video_360p.mp4?sig=2004b353fd16b81260088101eb51808ba25bf14ac00c62b39e7a754029bf4a0c&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1011/video_480p.mp4?sig=e7ca8a6b9832a1c8281c446d436db7464528977f24fc758e4e950f4ec714e385&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:25:46.471621Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547990,
+      "drama_id": 713223,
+      "external_id": "1-12",
+      "episode_index": 1012,
+      "episode_name": "S1E12",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/video.mp4?sig=094c307a1093ede68c9e12d6d4a75cfb06c58c30c5d45e58ffcf9c9db09e124e&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/video_360p.mp4?sig=b85280fa0ef297134e44d2c7d9273b48f7f2b8ff9150e8c515ccf546e3b6ccdb&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1012/video_480p.mp4?sig=a3d235d57861dbd462449f3ba331c315d21a9ca0b73e3930e74820280dcd07da&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:29:17.599375Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547991,
+      "drama_id": 713223,
+      "external_id": "1-13",
+      "episode_index": 1013,
+      "episode_name": "S1E13",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/video.mp4?sig=b1fc9986f21e745d12cfda8bc6eb46ee903b1e799b2f7ee2f85672b0f8a8d458&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/video_360p.mp4?sig=499048d3d90e05b05f9a7bfb1a8781d083470b8b29d76664bdb6d6ee92820a43&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1013/video_480p.mp4?sig=7b595a669b5c94ab911fa38e9245b2f902f0dab5b9eb680e2c4d778058eecdf6&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:33:02.467147Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547992,
+      "drama_id": 713223,
+      "external_id": "1-14",
+      "episode_index": 1014,
+      "episode_name": "S1E14",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/video.mp4?sig=98475e7cee728bcf58df52bb19a64cfc344ba3d20f92cd17898b9440709e924f&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/video_360p.mp4?sig=e1ba25941e9354b9c573d0a881d6d9975199ef9a5426f1ad0de42cdfb495d24d&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1014/video_480p.mp4?sig=e6c28a84e000a2d9bf6a8ddd5798fd7581691c716c4395f029aa358d49f0aeff&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:36:27.878562Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547993,
+      "drama_id": 713223,
+      "external_id": "1-15",
+      "episode_index": 1015,
+      "episode_name": "S1E15",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/video.mp4?sig=4a273686833e3e8297f5faf9daf2daf58362cbefe1ce489fd3b64ae7e7c106a7&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/video_360p.mp4?sig=83e4a92b2eb1f52337640aeda53776fa2702c7a58edb6710a2c2317c70093d29&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1015/video_480p.mp4?sig=e50f15b63102dc9de695736d216016bb286daac082ec838a3d19f8fa3fdb11e9&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:41:30.535081Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547994,
+      "drama_id": 713223,
+      "external_id": "1-16",
+      "episode_index": 1016,
+      "episode_name": "S1E16",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/video.mp4?sig=8c2eabd33b5e7541e4ab2a88bc05a846d94691713e14f8dae2203094fda1aa54&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/subtitle_ur.srt",
+          "lang": "ur"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/video_360p.mp4?sig=07033729b74d9080a44f6778f0466a5bbbc8388bb05411f6316458b9f63a49ae&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1016/video_480p.mp4?sig=48df5ce3d88988ec90de8d637e5497e9e3435c61a3821ef85bbe0b83b7d5959d&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:46:03.055428Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547995,
+      "drama_id": 713223,
+      "external_id": "1-17",
+      "episode_index": 1017,
+      "episode_name": "S1E17",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/video.mp4?sig=b769d77c1c54a7dc1898713ac8a0b449db2a2baceb7633604ce94311b97932c0&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/video_360p.mp4?sig=4dd18147759d9ad56869de0ea08a30d100fcacda82508927557768b9afb4450f&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1017/video_480p.mp4?sig=4032a3117a67e34089c8dbc30b7dbb8fc5feca717e649f62ebf6fa1f3e9da707&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:48:42.837615Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547996,
+      "drama_id": 713223,
+      "external_id": "1-18",
+      "episode_index": 1018,
+      "episode_name": "S1E18",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/video.mp4?sig=4466b9b87cb994d4ce3aad65e025b10825fd4d3407d25a48c3b6b3671e41b2a5&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/video_360p.mp4?sig=db7065005098324bc71d6d851d6fd87876ff93edacf2508dde278b737eee9492&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1018/video_480p.mp4?sig=e74f125142f078f73f4b9809fa035741c1393a3129c67e473ae1d0950d9677f1&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:51:22.601480Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547997,
+      "drama_id": 713223,
+      "external_id": "1-19",
+      "episode_index": 1019,
+      "episode_name": "S1E19",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/video.mp4?sig=4054e4a989cbab11b189bc31bf5ce3923a04fc42f4789e9a008255ebe850f91a&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/video_360p.mp4?sig=0343314792e254a849421151b58f2a6b320c7fdcdaf298b734d05022fe16d28c&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1019/video_480p.mp4?sig=2833a129e989001a75f9aadf6b365eaed684b6f0d2f0978d357f29efe6f7567b&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T16:54:33.591225Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    },
+    {
+      "id": 16547998,
+      "drama_id": 713223,
+      "external_id": "1-20",
+      "episode_index": 1020,
+      "episode_name": "S1E20",
+      "video_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/video.mp4?sig=1df4b69de1871abc0d8b61dcf65e12def3a4a0c20588416375f49f54d3b72e6e&expires=1773213390&mq=480p",
+      "subtitle_url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_ar.srt",
+      "subtitles": [
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_ar.srt",
+          "lang": "ar"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_bn.srt",
+          "lang": "bn"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_en.srt",
+          "lang": "en"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_fil.srt",
+          "lang": "fil"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_fr.srt",
+          "lang": "fr"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_in_id.srt",
+          "lang": "in_id"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_pa.srt",
+          "lang": "pa"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_pt.srt",
+          "lang": "pt"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_ru.srt",
+          "lang": "ru"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_ur.srt",
+          "lang": "ur"
+        },
+        {
+          "url": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/subtitle_zh.srt",
+          "lang": "zh"
+        }
+      ],
+      "qualities": {
+        "360p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/video_360p.mp4?sig=da40fb629f6158f577c4010e94506bbed68f39fecc3301962126b3b55f5d861c&expires=1773213390&mq=480p",
+        "480p": "https://cdn-short.stor.co.id/moviebox-series/s-w-a-t-0IIbMJ91ZI3/1020/video_480p.mp4?sig=5ed7b4674d43d996d575ecd1c14f511a474e91a2ef26579bcfcb9fae8cc3b286&expires=1773213390&mq=480p"
+      },
+      "status": "published",
+      "released_at": "2026-03-10T17:11:46.160041Z",
+      "created_at": "2026-03-10T15:37:46.812182Z"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "per_page": 20,
+    "total": 163,
+    "total_pages": 9
+  }
+}

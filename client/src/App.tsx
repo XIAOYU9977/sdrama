@@ -9,6 +9,12 @@ import Search from "./pages/Search";
 import DramaDetail from "./pages/DramaDetail";
 import Alphabet from "./pages/Alphabet";
 import NotFound from "./pages/NotFound";
+import HistoryPage from "./pages/History";
+import MovieboxDetail from "./pages/MovieboxDetail";
+import MovieboxBrowse from "./pages/MovieboxBrowse";
+import AnimeHome from "./pages/AnimeHome";
+import AnimeBrowse from "./pages/AnimeBrowse";
+import AnimeDetail from "./pages/AnimeDetail";
 
 // Fix: Import TooltipProvider yang benar
 import { TooltipProvider } from "@radix-ui/react-tooltip";
@@ -18,6 +24,17 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/browse" component={Browse} />
+      <Route path="/movies">
+        <MovieboxBrowse type="movies" />
+      </Route>
+      <Route path="/series">
+        <MovieboxBrowse type="series" />
+      </Route>
+      <Route path="/moviebox/:id" component={MovieboxDetail} />
+      <Route path="/anime" component={AnimeHome} />
+      <Route path="/anime/browse" component={AnimeBrowse} />
+      <Route path="/anime/:id" component={AnimeDetail} />
+      <Route path="/history" component={HistoryPage} />
       <Route path="/search" component={Search} />
       <Route path="/drama/:id" component={DramaDetail} />
       <Route path="/alphabet" component={Alphabet} />

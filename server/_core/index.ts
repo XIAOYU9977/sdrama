@@ -1,5 +1,5 @@
 import "dotenv/config";
-process.env.NODE_ENV = process.env.NODE_ENV || 'development';
+process.env.NODE_ENV = process.env.NODE_ENV || "development";
 import express from "express";
 import { createServer } from "http";
 import net from "net";
@@ -53,12 +53,19 @@ async function startServer() {
     serveStatic(app);
   }
 
-  app.use((err: any, req: express.Request, res: express.Response, next: express.NextFunction) => {
-    if (err instanceof URIError) {
-      return res.status(400).send("Invalid URL");
+  app.use(
+    (
+      err: any,
+      req: express.Request,
+      res: express.Response,
+      next: express.NextFunction
+    ) => {
+      if (err instanceof URIError) {
+        return res.status(400).send("Invalid URL");
+      }
+      next(err);
     }
-    next(err);
-  });
+  );
 
   const preferredPort = parseInt(process.env.PORT || "3000");
   const port = await findAvailablePort(preferredPort);

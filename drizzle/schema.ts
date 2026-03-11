@@ -1,4 +1,11 @@
-import { int, mysqlEnum, mysqlTable, text, timestamp, varchar } from "drizzle-orm/mysql-core";
+import {
+  int,
+  mysqlEnum,
+  mysqlTable,
+  text,
+  timestamp,
+  varchar,
+} from "drizzle-orm/mysql-core";
 
 /**
  * Core user table backing auth flow.
@@ -24,5 +31,20 @@ export const users = mysqlTable("users", {
 
 export type User = typeof users.$inferSelect;
 export type InsertUser = typeof users.$inferInsert;
+
+export const watchHistory = mysqlTable("watchHistory", {
+  id: int("id").autoincrement().primaryKey(),
+  userId: int("userId").notNull(),
+  mediaType: mysqlEnum("mediaType", ["drama", "movie", "series"]).notNull(),
+  mediaId: int("mediaId").notNull(),
+  title: text("title").notNull(),
+  coverUrl: varchar("coverUrl", { length: 500 }),
+  episodeIndex: int("episodeIndex").notNull().default(1),
+  progressSeconds: int("progressSeconds").notNull().default(0),
+  updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
+});
+
+export type WatchHistory = typeof watchHistory.$inferSelect;
+export type InsertWatchHistory = typeof watchHistory.$inferInsert;
 
 // TODO: Add your tables here

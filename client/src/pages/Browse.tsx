@@ -15,9 +15,15 @@ export default function Browse() {
   const [tag, setTag] = useState(params.get("tag") || "");
   const [language, setLanguage] = useState(params.get("language") || "");
   const [sortBy, setSortBy] = useState(params.get("sort_by") || "updated_at");
-  const [sortOrder, setSortOrder] = useState(params.get("sort_order") || "desc");
+  const [sortOrder, setSortOrder] = useState(
+    params.get("sort_order") || "desc"
+  );
 
-  const { data: dramaData, isLoading, error } = useDramaList(page, 20, {
+  const {
+    data: dramaData,
+    isLoading,
+    error,
+  } = useDramaList(page, 20, {
     provider: provider || undefined,
     tag: tag || undefined,
     language: language || undefined,
@@ -57,7 +63,7 @@ export default function Browse() {
                 </label>
                 <select
                   value={provider}
-                  onChange={(e) => {
+                  onChange={e => {
                     setProvider(e.target.value);
                     handleFilterChange();
                   }}
@@ -78,7 +84,7 @@ export default function Browse() {
                 </label>
                 <select
                   value={tag}
-                  onChange={(e) => {
+                  onChange={e => {
                     setTag(e.target.value);
                     handleFilterChange();
                   }}
@@ -99,7 +105,7 @@ export default function Browse() {
                 </label>
                 <select
                   value={language}
-                  onChange={(e) => {
+                  onChange={e => {
                     setLanguage(e.target.value);
                     handleFilterChange();
                   }}
@@ -119,7 +125,7 @@ export default function Browse() {
                 </label>
                 <select
                   value={sortBy}
-                  onChange={(e) => {
+                  onChange={e => {
                     setSortBy(e.target.value);
                     handleFilterChange();
                   }}
@@ -137,7 +143,7 @@ export default function Browse() {
                 </label>
                 <select
                   value={sortOrder}
-                  onChange={(e) => {
+                  onChange={e => {
                     setSortOrder(e.target.value);
                     handleFilterChange();
                   }}
@@ -180,7 +186,7 @@ export default function Browse() {
             ) : (
               <>
                 <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 mb-8">
-                  {dramaData?.data.map((drama) => (
+                  {dramaData?.data.map(drama => (
                     <DramaCard key={drama.id} drama={drama} />
                   ))}
                 </div>
@@ -196,7 +202,9 @@ export default function Browse() {
                       <ChevronLeft className="h-4 w-4" />
                     </Button>
 
-                    {Array.from({ length: Math.min(5, dramaData.meta.total_pages) }).map((_, i) => {
+                    {Array.from({
+                      length: Math.min(5, dramaData.meta.total_pages),
+                    }).map((_, i) => {
                       const pageNum = Math.max(1, page - 2) + i;
                       if (pageNum > dramaData.meta.total_pages) return null;
                       return (

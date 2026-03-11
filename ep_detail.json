@@ -1,0 +1,46 @@
+{
+  "data": {
+    "id": "demon-slayer-kimetsu-no-yaiba?ep=1",
+    "anime_id": "demon-slayer-kimetsu-no-yaiba",
+    "episode_number": 1,
+    "episode_title": "Cruelty",
+    "video_urls": {
+      "360p": "https://cdn-anime.stor.co.id/stream/AnimeHLS/Demon_Slayer_Kimetsu_no_Yaiba/E1/360p/playlist.m3u8?token=1770b2bfc1a5c9f57366db8acbf193ac091882cf104e8220df338cfe714a343b&expires=1773241469&mq=480p"
+    },
+    "durations": {
+      "720p": 1419.9779999999987,
+      "1080p": 1419.9789999999985,
+      "360p": 1419.984
+    },
+    "subtitles": [
+      {
+        "lang": "id",
+        "label": "Indonesian",
+        "url": "https://cdn-anime.stor.co.id/stream/AnimeHLS/SUB/Demon_Slayer_Kimetsu_no_Yaiba/Demon_Slayer_Kimetsu_no_Yaiba-E1-Indonesian.vtt?token=97c921966e4915737d3f2de349cfdaba6ff6d07ee9a751cf81ef0fde0085c0d3&expires=1773241469&mq=480p",
+        "is_default": true
+      },
+      {
+        "lang": "en",
+        "label": "English",
+        "url": "https://cdn-anime.stor.co.id/stream/AnimeHLS/SUB/Demon_Slayer_Kimetsu_no_Yaiba/Demon_Slayer_Kimetsu_no_Yaiba-E1-English.vtt?token=94a9589334afca8b1571efca01db1de9ccee6a73d04f6edd695cd30dc0af4a71&expires=1773241469&mq=480p",
+        "is_default": false
+      },
+      {
+        "lang": "Portuguese - Português (Brasil)",
+        "label": "Portuguese - Português (Brasil)",
+        "url": "https://cdn-anime.stor.co.id/stream/AnimeHLS/SUB/Demon_Slayer_Kimetsu_no_Yaiba/Demon_Slayer_Kimetsu_no_Yaiba-E1-Portuguese_Portugu_s_Brasil.vtt?token=7db5fb6aecd87d3c100f2662bc663a568a25a322ce6c7bf94404da00628fec14&expires=1773241469&mq=480p",
+        "is_default": false
+      },
+      {
+        "lang": "Spanish - Español (LA)",
+        "label": "Spanish - Español (LA)",
+        "url": "https://cdn-anime.stor.co.id/stream/AnimeHLS/SUB/Demon_Slayer_Kimetsu_no_Yaiba/Demon_Slayer_Kimetsu_no_Yaiba-E1-Spanish_Espa_ol_La.vtt?token=3efcf3e868af19c6d779b0facf507669e8b5d6eb05c135a4b54b64fe83e010bd&expires=1773241469&mq=480p",
+        "is_default": false
+      }
+    ],
+    "video_type": "hls",
+    "intro": null,
+    "outro": null,
+    "url_expires_at": 1773241469
+  }
+}

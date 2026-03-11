@@ -45,7 +45,10 @@ export default function DramaDetail() {
   const drama = dramaDetail?.drama || null;
   const tags = dramaDetail?.tags || [];
   const episodes = dramaDetail?.episodes || [];
-  const selectedEpisode = (episodes && episodes.length > 0) ? episodes[selectedEpisodeIndex] : undefined;
+  const selectedEpisode =
+    episodes && episodes.length > 0
+      ? episodes[selectedEpisodeIndex]
+      : undefined;
 
   return (
     <div className="min-h-screen bg-background">
@@ -58,11 +61,15 @@ export default function DramaDetail() {
           <div className="md:col-span-1">
             <div className="relative overflow-hidden rounded-lg bg-muted shadow-lg">
               <img
-                src={drama?.cover_url || "https://placehold.co/400x600?text=No+Cover"}
+                src={
+                  drama?.cover_url ||
+                  "https://placehold.co/400x600?text=No+Cover"
+                }
                 alt={drama?.title || "Drama Cover"}
                 className="w-full h-auto object-cover"
-                onError={(e) => {
-                  e.currentTarget.src = "https://placehold.co/400x600?text=No+Cover";
+                onError={e => {
+                  e.currentTarget.src =
+                    "https://placehold.co/400x600?text=No+Cover";
                 }}
               />
             </div>
@@ -94,9 +101,11 @@ export default function DramaDetail() {
 
             {tags && tags.length > 0 && (
               <div className="mb-6">
-                <h3 className="font-semibold text-card-foreground mb-2">Tags</h3>
+                <h3 className="font-semibold text-card-foreground mb-2">
+                  Tags
+                </h3>
                 <div className="flex flex-wrap gap-2">
-                  {tags.map((tag) => (
+                  {tags.map(tag => (
                     <span
                       key={tag.id}
                       className="inline-block px-3 py-1 rounded-full bg-primary/20 text-primary text-sm font-medium"
@@ -121,7 +130,13 @@ export default function DramaDetail() {
               Watch Now
             </h2>
             <VideoPlayer
-              episode={selectedEpisode}
+              episode={selectedEpisode as any}
+              mediaMeta={{
+                mediaType: "drama",
+                mediaId: drama.id,
+                title: drama.title,
+                coverUrl: drama.cover_url,
+              }}
               onNext={
                 selectedEpisodeIndex < (episodes?.length || 0) - 1
                   ? () => setSelectedEpisodeIndex(selectedEpisodeIndex + 1)
@@ -132,15 +147,16 @@ export default function DramaDetail() {
                   ? () => setSelectedEpisodeIndex(selectedEpisodeIndex - 1)
                   : undefined
               }
+              allEpisodes={episodes as any}
+              currentIndex={selectedEpisodeIndex}
+              onSelectEpisode={(index: number) => setSelectedEpisodeIndex(index)}
             />
           </div>
         )}
 
         {/* Episodes List */}
         <div>
-          <h2 className="text-2xl font-bold text-foreground mb-4">
-            Episodes
-          </h2>
+          <h2 className="text-2xl font-bold text-foreground mb-4">Episodes</h2>
           {episodes && episodes.length > 0 ? (
             <div className="flex overflow-x-auto md:flex-wrap gap-3 md:gap-4 pb-4 md:pb-0 scrollbar-hide snap-x w-full">
               {episodes.map((episode, index) => (
@@ -152,24 +168,28 @@ export default function DramaDetail() {
                     px-4 py-3 border-b-2 md:border-0 rounded-none md:rounded-lg min-w-[max-content] md:min-w-[140px]
                     md:p-4 
                     ${
-                    selectedEpisodeIndex === index
-                      ? "border-primary text-primary bg-primary/10 md:bg-primary md:text-primary-foreground md:shadow-md md:ring-2 md:ring-primary md:ring-offset-background md:ring-offset-2"
-                      : "border-transparent text-muted-foreground hover:text-foreground hover:bg-accent/50 md:bg-card md:text-card-foreground md:hover:bg-secondary md:border-border md:border"
-                  }`}
+                      selectedEpisodeIndex === index
+                        ? "border-primary text-primary bg-primary/10 md:bg-primary md:text-primary-foreground md:shadow-md md:ring-2 md:ring-primary md:ring-offset-background md:ring-offset-2"
+                        : "border-transparent text-muted-foreground hover:text-foreground hover:bg-accent/50 md:bg-card md:text-card-foreground md:hover:bg-secondary md:border-border md:border"
+                    }`}
                 >
-                  <h3 className={`font-semibold whitespace-nowrap md:whitespace-normal mb-0 md:mb-1 ${selectedEpisodeIndex === index ? 'font-bold' : ''}`}>
+                  <h3
+                    className={`font-semibold whitespace-nowrap md:whitespace-normal mb-0 md:mb-1 ${selectedEpisodeIndex === index ? "font-bold" : ""}`}
+                  >
                     {episode?.episode_name || `Episode ${index + 1}`}
                   </h3>
                   <p className="text-xs opacity-75 hidden md:block">
-                    {episode?.released_at ? new Date(episode.released_at).toLocaleDateString() : "Unknown release date"}
+                    {episode?.released_at
+                      ? new Date(episode.released_at).toLocaleDateString()
+                      : "Unknown release date"}
                   </p>
                 </button>
               ))}
             </div>
           ) : (
-             <div className="text-muted-foreground p-8 rounded-lg bg-muted text-center">
-                 No episodes available yet.
-             </div>
+            <div className="text-muted-foreground p-8 rounded-lg bg-muted text-center">
+              No episodes available yet.
+            </div>
           )}
         </div>
       </main>
