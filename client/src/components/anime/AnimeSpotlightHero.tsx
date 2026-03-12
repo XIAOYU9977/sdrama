@@ -20,24 +20,29 @@ export function AnimeSpotlightHero() {
 
   // Pick the first item from spotlight
   const spotlightItem = data.data[0];
-  const bannerImage = spotlightItem.anilist_data?.bannerImage || spotlightItem.cover_url;
+  const bannerImage = spotlightItem.anilist_data?.bannerImage || spotlightItem.cover_url || "https://placehold.co/1280x400/111827/FFF?text=No+Banner";
   const description = spotlightItem.anilist_data?.description?.replace(/<[^>]*>?/gm, '') || spotlightItem.description || '';
 
   return (
-    <div className="relative w-full aspect-[16/9] md:aspect-[21/9] lg:aspect-[3/1] overflow-hidden bg-black/90 mb-8 md:mb-12 group rounded-b-3xl">
+    <div className="relative w-full aspect-[16/9] md:aspect-[21/9] lg:aspect-[3/1] bg-black mb-8 md:mb-12 group rounded-b-3xl overflow-hidden shadow-2xl">
       {/* Background Banner */}
-      <img
-        src={bannerImage}
-        alt={spotlightItem.name}
-        className="w-full h-full object-cover opacity-50 transition-opacity duration-700 group-hover:opacity-40"
-      />
+      <div className="absolute inset-0 z-0">
+        <img
+          src={bannerImage}
+          alt={spotlightItem.name}
+          className="w-full h-full object-cover opacity-60 transition-opacity duration-700 group-hover:opacity-40"
+          onError={(e) => {
+            e.currentTarget.src = "https://placehold.co/1280x400/111827/FFF?text=No+Banner";
+          }}
+        />
+      </div>
       
       {/* Gradients */}
-      <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
-      <div className="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent w-3/4" />
+      <div className="absolute inset-0 z-10 bg-gradient-to-t from-background via-background/40 to-transparent" />
+      <div className="absolute inset-0 z-10 bg-gradient-to-r from-background via-background/60 to-transparent w-3/4" />
 
       {/* Content */}
-      <div className="absolute inset-0 top-1/2 -translate-y-1/2 container flex flex-col justify-center gap-4 py-8">
+      <div className="absolute inset-0 z-20 top-1/2 -translate-y-1/2 container flex flex-col justify-center gap-4 py-8">
         <div className="flex gap-2 items-center flex-wrap">
            <span className="px-2 py-1 text-xs font-bold text-black bg-primary rounded uppercase">
              Spotlight

@@ -75,7 +75,7 @@ export function EpisodeSheet({
                   }`}
                 >
                   <span className="text-sm sm:text-base font-bold">
-                    {ep.episode_name ? ep.episode_name.replace(/S\d+E/, '') : i + 1}
+                    {ep.episode_name ? ep.episode_name.replace(/Episode\s*/i, 'E').replace(/S\d+E/, '') : `E${(i + 1).toString().padStart(2, "0")}`}
                   </span>
                   {isActive && <Play className="w-3 h-3 absolute bottom-1 right-1 opacity-70" />}
                 </button>

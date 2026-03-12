@@ -1,4 +1,4 @@
-import { usePopularDramas, useTrendingDramas } from "@/hooks/useDrama";
+import { usePopularShorts, useTrendingShorts } from "@/hooks/useShort";
 import { usePopularMoviebox } from "@/hooks/useMoviebox";
 import { usePopularAnime } from "@/hooks/useAnime";
 import { DramaCard } from "@/components/DramaCard";
@@ -13,12 +13,12 @@ export default function Home() {
     data: popularData,
     isLoading: popularLoading,
     error: popularError,
-  } = usePopularDramas(1, 12);
+  } = usePopularShorts(1, 12);
   const {
     data: trendingData,
     isLoading: trendingLoading,
     error: trendingError,
-  } = useTrendingDramas(1, 12);
+  } = useTrendingShorts(1, 12);
 
   const {
     data: popularMovies,
@@ -47,7 +47,7 @@ export default function Home() {
         <section className="mb-12 md:mb-16">
           <div className="rounded-lg bg-gradient-to-r from-primary/20 to-primary/10 p-8 md:p-12">
             <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-              Welcome to SDrama
+              Welcome to StreamDL
             </h1>
             <p className="text-lg text-muted-foreground mb-6 max-w-2xl">
               Discover and watch your favorite dramas from multiple providers.
@@ -67,13 +67,13 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Popular Dramas */}
+        {/* Popular Shorts */}
         <section className="mb-12 md:mb-16">
           <div className="mb-6 flex items-center justify-between">
             <h2 className="text-2xl md:text-3xl font-bold text-foreground">
-              Popular Dramas
+              Popular Shorts
             </h2>
-            <Link href="/browse?sort_by=play_count">
+            <Link href="/shorts?sort_by=play_count">
               <div className="text-sm font-medium text-primary hover:text-primary/80 transition-colors cursor-pointer">
                 View All →
               </div>
@@ -83,7 +83,7 @@ export default function Home() {
           {popularError && (
             <div className="flex items-center gap-3 rounded-lg bg-destructive/10 p-4 text-destructive">
               <AlertCircle className="h-5 w-5" />
-              <p>Failed to load popular dramas. Please try again later.</p>
+              <p>Failed to load popular shorts. Please try again later.</p>
             </div>
           )}
 
@@ -100,13 +100,13 @@ export default function Home() {
           )}
         </section>
 
-        {/* Trending Dramas */}
+        {/* Trending Shorts */}
         <section>
           <div className="mb-6 flex items-center justify-between">
             <h2 className="text-2xl md:text-3xl font-bold text-foreground">
-              Trending Now
+              Trending Shorts
             </h2>
-            <Link href="/browse?sort_by=updated_at">
+            <Link href="/shorts?sort_by=updated_at">
               <div className="text-sm font-medium text-primary hover:text-primary/80 transition-colors cursor-pointer">
                 View All →
               </div>
@@ -116,7 +116,7 @@ export default function Home() {
           {trendingError && (
             <div className="flex items-center gap-3 rounded-lg bg-destructive/10 p-4 text-destructive">
               <AlertCircle className="h-5 w-5" />
-              <p>Failed to load trending dramas. Please try again later.</p>
+              <p>Failed to load trending shorts. Please try again later.</p>
             </div>
           )}
 
@@ -236,8 +236,8 @@ export default function Home() {
       {/* Footer */}
       <footer className="border-t border-border bg-card mt-16 py-8">
         <div className="container text-center text-sm text-muted-foreground">
-          <p>SDrama © 2024. All rights reserved.</p>
-          <p className="mt-2">Powered by SDrama API</p>
+          <p>StreamDL © 2024. All rights reserved.</p>
+          <p className="mt-2">Powered by StreamDL API</p>
         </div>
       </footer>
     </div>

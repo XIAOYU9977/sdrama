@@ -176,7 +176,9 @@ export default function DramaDetail() {
                   <h3
                     className={`font-semibold whitespace-nowrap md:whitespace-normal mb-0 md:mb-1 ${selectedEpisodeIndex === index ? "font-bold" : ""}`}
                   >
-                    {episode?.episode_name || `Episode ${index + 1}`}
+                    {episode?.episode_name 
+                      ? episode.episode_name.replace(/Episode\s*/i, 'E').replace(/S\d+E/, '') 
+                      : `E${(index + 1).toString().padStart(2, "0")}`}
                   </h3>
                   <p className="text-xs opacity-75 hidden md:block">
                     {episode?.released_at

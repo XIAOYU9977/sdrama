@@ -5,6 +5,7 @@ import Hls from "hls.js";
 import { useUpdateWatchHistory } from "@/hooks/useHistory";
 import { EpisodeSheet } from "./player/EpisodeSheet";
 import { TouchMenu } from "./player/TouchMenu";
+import { SettingsMenu } from "./player/SettingsMenu";
 
 interface CinemaPlayerProps {
   episode: Episode;
@@ -48,7 +49,18 @@ export function CinemaPlayer({
   const [controlsActive, setControlsActive] = useState(true);
 
   // Menus state
-  const [activeMenu, setActiveMenu] = useState<"none" | "quality" | "subtitle" | "episodes">("none");
+  const [activeMenu, setActiveMenu] = useState<"none" | "settings" | "episodes">("none");
+  const [subtitleSize, setSubtitleSize] = useState<"small" | "medium" | "large">("medium");
+  
+  const [subtitlePosition, setSubtitlePosition] = useState<number>(() => {
+    const saved = localStorage.getItem("subtitlePosition");
+    return saved ? parseInt(saved) : 10;
+  });
+
+  const handleSubtitlePosition = (pos: number) => {
+    setSubtitlePosition(pos);
+    localStorage.setItem("subtitlePosition", pos.toString());
+  };
 
   const hlsRef = useRef<Hls | null>(null);
   let controlsTimeout = useRef<NodeJS.Timeout | null>(null);
@@ -166,12 +178,12 @@ export function CinemaPlayer({
   const [currentSubtitleText, setCurrentSubtitleText] = useState("");
   const [subtitleOffset, setSubtitleOffset] = useState(0);
 
-  // Sync Video Subtitle Tracks natively as fallback
+  // Sync Video Subtitle Tracks natively as fallback - always hidden so we style with custom overlay
   useEffect(() => {
     if (videoRef.current && activeSubtitle !== "off") {
       const tracks = videoRef.current.textTracks;
       for (let i = 0; i < tracks.length; i++) {
-        tracks[i].mode = tracks[i].language === activeSubtitle ? "showing" : "hidden";
+        tracks[i].mode = "hidden";
       }
     }
   }, [activeSubtitle, episode.video_url]);
@@ -333,7 +345,7 @@ export function CinemaPlayer({
     if (videoRef.current) {
       const tracks = videoRef.current.textTracks;
       for (let i = 0; i < tracks.length; i++) {
-        tracks[i].mode = tracks[i].language === lang ? "showing" : "hidden";
+        tracks[i].mode = "hidden"; // Hidden so we can style internally
       }
     }
   };
@@ -401,8 +413,8 @@ export function CinemaPlayer({
       {/* Internal SRT Overlay */}
       {currentSubtitleText && activeSubtitle !== "off" && (
         <div
-          className="absolute left-0 right-0 w-full flex flex-col items-center justify-center pointer-events-none px-4 z-40"
-          style={{ bottom: "10%" }}
+          className="absolute left-0 right-0 w-full flex flex-col items-center justify-center pointer-events-none px-4 z-40 transition-all duration-300"
+          style={{ bottom: `${subtitlePosition}%` }}
         >
           {currentSubtitleText.split("\n").map((line, i) => (
             <span
@@ -410,7 +422,9 @@ export function CinemaPlayer({
               className="text-white text-center font-bold max-w-full inline-block px-2 py-0.5 rounded bg-black/40"
               style={{
                 fontFamily: "'Inter', sans-serif",
-                fontSize: "clamp(1rem, 2.5vw, 1.5rem)",
+                fontSize: subtitleSize === "small" ? "clamp(0.8rem, 2vw, 1.2rem)" 
+                        : subtitleSize === "large" ? "clamp(1.5rem, 4vw, 2.5rem)" 
+                        : "clamp(1rem, 2.5vw, 1.5rem)",
                 textShadow: "1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 0px 1px 2px rgba(0,0,0,0.8)",
               }}
             >
@@ -465,28 +479,30 @@ export function CinemaPlayer({
         }}
       />
       
-      <TouchMenu
-        isOpen={activeMenu === "quality"}
+      <SettingsMenu
+        isOpen={activeMenu === "settings"}
         onClose={() => setActiveMenu("none")}
-        title="Video Quality"
-        selectedId={quality}
-        onSelect={changeQuality}
-        options={[
+        qualityOptions={[
           { id: "-1", label: "Auto" },
           ...qualities.map(q => ({ id: q.origIndex.toString(), label: `${q.height}p` }))
         ]}
-      />
-
-      <TouchMenu
-        isOpen={activeMenu === "subtitle"}
-        onClose={() => setActiveMenu("none")}
-        title="Subtitles"
-        selectedId={activeSubtitle}
-        onSelect={changeSubtitle}
-        options={[
+        selectedQuality={quality}
+        onSelectQuality={changeQuality}
+        languageOptions={[
           { id: "off", label: "Off" },
           ...subtitlesList.map(s => ({ id: s.lang, label: s.lang ? String(s.lang).toUpperCase() : "UNKNOWN" }))
         ]}
+        selectedLanguage={activeSubtitle}
+        onSelectLanguage={changeSubtitle}
+        sizeOptions={[
+          { id: "small", label: "Small" },
+          { id: "medium", label: "Medium" },
+          { id: "large", label: "Large" }
+        ]}
+        selectedSize={subtitleSize}
+        onSelectSize={(s) => setSubtitleSize(s as any)}
+        selectedPosition={subtitlePosition}
+        onSelectPosition={handleSubtitlePosition}
       />
 
       {/* Desktop/Tablet Controls Bar */}
@@ -553,7 +569,9 @@ export function CinemaPlayer({
             </div>
             
             <div className="hidden sm:flex items-center ml-2 border-l border-white/20 pl-4 text-sm font-medium opacity-80">
-              {episode.episode_name || `Episode ${episode.episode_index || currentIndex + 1}`}
+              {episode.episode_name 
+                ? episode.episode_name.replace(/Episode\s*/i, 'E').replace(/S\d+E/, '') 
+                : `E${(episode.episode_index || currentIndex + 1).toString().padStart(2, "0")}`}
             </div>
           </div>
 
@@ -568,20 +586,10 @@ export function CinemaPlayer({
               </button>
             )}
 
-            {subtitlesList.length > 0 && (
-              <button
-                onClick={() => setActiveMenu(activeMenu === "subtitle" ? "none" : "subtitle")}
-                className={`p-2 min-w-[44px] min-h-[44px] flex items-center justify-center hover:text-primary transition touch-manipulation ${activeMenu === "subtitle" ? "text-primary" : ""}`}
-                title="Subtitles"
-              >
-                <MessageSquare className="w-6 h-6 sm:w-5 sm:h-5" />
-              </button>
-            )}
-
             <button
-              onClick={() => setActiveMenu(activeMenu === "quality" ? "none" : "quality")}
-              className={`p-2 min-w-[44px] min-h-[44px] flex items-center justify-center hover:text-primary transition touch-manipulation ${activeMenu === "quality" ? "text-primary" : ""}`}
-              title="Quality"
+              onClick={() => setActiveMenu(activeMenu === "settings" ? "none" : "settings")}
+              className={`p-2 min-w-[44px] min-h-[44px] flex items-center justify-center hover:text-primary transition touch-manipulation ${activeMenu === "settings" ? "text-primary" : ""}`}
+              title="Settings"
             >
               <Settings className="w-6 h-6 sm:w-5 sm:h-5" />
             </button>

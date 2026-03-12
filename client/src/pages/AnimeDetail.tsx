@@ -173,7 +173,7 @@ export default function AnimeDetail() {
               allEpisodes={episodesList.map((ep) => ({
                 id: String(ep.id ?? getEpNum(ep)),
                 episode_index: getEpNum(ep),
-                title: `Episode ${getEpNum(ep)}`,
+                title: `E${getEpNum(ep).toString().padStart(2, "0")}`,
               })) as any[]}
               currentIndex={currentIdx}
               onSelectEpisode={(idx) => {
@@ -324,7 +324,7 @@ export default function AnimeDetail() {
                             : "bg-card text-card-foreground border-border hover:border-primary/50 hover:text-primary"
                         }`}
                       >
-                        {epNum}
+                        {`E${epNum.toString().padStart(2, "0")}`}
                       </button>
                     );
                   })}

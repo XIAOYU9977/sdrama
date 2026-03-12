@@ -114,7 +114,7 @@ export default function AnimeHome() {
       {/* Basic Footer */}
       <footer className="border-t border-border bg-card py-8">
         <div className="container flex flex-col items-center justify-center gap-2 text-center text-sm text-muted-foreground">
-          <p>SDrama Anime © 2024. All rights reserved.</p>
+          <p>StreamDL Anime © 2024. All rights reserved.</p>
           <p>Powered by stor.co.id</p>
         </div>
       </footer>

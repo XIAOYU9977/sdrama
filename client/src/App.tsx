@@ -15,6 +15,7 @@ import MovieboxBrowse from "./pages/MovieboxBrowse";
 import AnimeHome from "./pages/AnimeHome";
 import AnimeBrowse from "./pages/AnimeBrowse";
 import AnimeDetail from "./pages/AnimeDetail";
+import ShortBrowse from "./pages/ShortBrowse";
 
 // Fix: Import TooltipProvider yang benar
 import { TooltipProvider } from "@radix-ui/react-tooltip";
@@ -31,6 +32,7 @@ function Router() {
         <MovieboxBrowse type="series" />
       </Route>
       <Route path="/moviebox/:id" component={MovieboxDetail} />
+      <Route path="/shorts" component={ShortBrowse} />
       <Route path="/anime" component={AnimeHome} />
       <Route path="/anime/browse" component={AnimeBrowse} />
       <Route path="/anime/:id" component={AnimeDetail} />

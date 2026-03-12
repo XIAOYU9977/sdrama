@@ -4,7 +4,7 @@ import { DramaCard } from "@/components/DramaCard";
 import { Header } from "@/components/Header";
 import { Loader2, AlertCircle } from "lucide-react";
 import { useLocation } from "wouter";
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import { Button } from "@/components/ui/button";
 
 export default function MovieboxBrowse({ type }: { type: "movies" | "series" }) {
@@ -20,10 +20,23 @@ export default function MovieboxBrowse({ type }: { type: "movies" | "series" }) 
     setItems([]);
   }, [type, tag]);
 
-  // Accumulate items
+  // Track which pages have been loaded to prevent duplicate appends from React Query refetches
+  const loadedPagesRef = useRef<Set<number>>(new Set());
+
+  // Accumulate items with dedup
   useEffect(() => {
     if (data?.data) {
-      setItems(prev => page === 1 ? data.data : [...prev, ...data.data]);
+      if (page === 1) {
+        loadedPagesRef.current = new Set([1]);
+        setItems(data.data);
+      } else if (!loadedPagesRef.current.has(page)) {
+        loadedPagesRef.current.add(page);
+        setItems(prev => {
+          const existingIds = new Set(prev.map((item: any) => item.id));
+          const newItems = data.data.filter((item: any) => !existingIds.has(item.id));
+          return [...prev, ...newItems];
+        });
+      }
     }
   }, [data, page]);
 
@@ -78,7 +91,7 @@ export default function MovieboxBrowse({ type }: { type: "movies" | "series" }) 
               {items.map((item: any, index: number) => {
                 const isLast = index === items.length - 1;
                 return (
-                  <div key={`${item.id}-${index}`} ref={isLast ? loadMoreRef : null}>
+                  <div key={item.id} ref={isLast ? loadMoreRef : null}>
                     <DramaCard drama={item} />
                   </div>
                 );

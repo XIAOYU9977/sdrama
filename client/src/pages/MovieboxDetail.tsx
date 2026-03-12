@@ -234,7 +234,7 @@ export default function MovieboxDetail({ params }: { params: { id: string } }) {
                           : "bg-card text-card-foreground border-border hover:border-primary/50 hover:text-primary"
                       }`}
                     >
-                      {i + 1}
+                      {isMovie ? "Watch" : `E${(i + 1).toString().padStart(2, "0")}`}
                     </button>
                   );
                 })}

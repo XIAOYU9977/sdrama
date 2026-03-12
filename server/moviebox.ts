@@ -128,6 +128,16 @@ export async function getMovieboxList(params: {
   const path = `/api/moviebox?${searchParams.toString()}`;
   const response = await movieboxFetchCached<PaginatedResponse<any>>(path, {}, 300); // 5 min cache
   
+  // Deduplicate items by ID to prevent duplicates from upstream API
+  if (response.data) {
+    const seen = new Set<number>();
+    response.data = response.data.filter((item: any) => {
+      if (seen.has(item.id)) return false;
+      seen.add(item.id);
+      return true;
+    });
+  }
+  
   // local fix for sorting by vote_average: unrated movies to bottom
   if (params.sort_by === "vote_average" && response.data) {
     response.data.sort((a, b) => {
